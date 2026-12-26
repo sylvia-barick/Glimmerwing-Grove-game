@@ -1,0 +1,19 @@
+{
+  "name": "glimmerwing-grove",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A cozy pixel-art fairy platformer with 36 levels, 6 realms and 6 bosses, built with Phaser 4 and TypeScript.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/build.mjs --serve",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "check:assets": "node scripts/check-assets.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "phaser": "4.2.1",
+    "typescript": "^5.9.3"
+  }
+}
