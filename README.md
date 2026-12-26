@@ -4,8 +4,6 @@ A cozy pixel-art platformer that runs in the browser. You play a fairy who flaps
 
 **[Play it now](https://glimmerwing-grove.vercel.app)**
 
-Built with [Phaser 4](https://phaser.io/) and TypeScript.
-
 ![Title screen](docs/screenshots/title.jpg)
 
 | Mushroom Hollow | Starlight Frostglade |
