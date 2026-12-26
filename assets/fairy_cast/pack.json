@@ -1,0 +1,61 @@
+{
+  "fairy_cast": {
+    "files": [
+      {
+        "type": "image",
+        "key": "fairy_cast__f000",
+        "url": "assets/fairy_cast/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f001",
+        "url": "assets/fairy_cast/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f002",
+        "url": "assets/fairy_cast/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f003",
+        "url": "assets/fairy_cast/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f004",
+        "url": "assets/fairy_cast/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f005",
+        "url": "assets/fairy_cast/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f006",
+        "url": "assets/fairy_cast/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f007",
+        "url": "assets/fairy_cast/frame_007.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f008",
+        "url": "assets/fairy_cast/frame_008.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_cast__f009",
+        "url": "assets/fairy_cast/frame_009.png"
+      },
+      {
+        "type": "animation",
+        "key": "fairy_cast__anims",
+        "url": "assets/fairy_cast/animation.json"
+      }
+    ]
+  }
+}
