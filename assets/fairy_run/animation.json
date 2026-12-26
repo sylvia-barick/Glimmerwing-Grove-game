@@ -1,0 +1,72 @@
+{
+  "anims": [
+    {
+      "key": "fairy_run",
+      "type": "frame",
+      "frameRate": 10,
+      "repeat": -1,
+      "frames": [
+        {
+          "key": "fairy_run__f000",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f001",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f002",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f003",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f004",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f005",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f006",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f007",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f008",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f009",
+          "frame": "__BASE"
+        },
+        {
+          "key": "fairy_run__f010",
+          "frame": "__BASE"
+        }
+      ]
+    }
+  ],
+  "cycleSeconds": 1.1,
+  "strideHeights": 1.54,
+  "textureSize": [
+    128,
+    128
+  ],
+  "contentBox": [
+    30,
+    39,
+    98,
+    124
+  ],
+  "origin": [
+    0.5,
+    0.9688
+  ]
+}

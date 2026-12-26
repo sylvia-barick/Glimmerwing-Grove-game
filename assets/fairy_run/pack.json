@@ -1,0 +1,66 @@
+{
+  "fairy_run": {
+    "files": [
+      {
+        "type": "image",
+        "key": "fairy_run__f000",
+        "url": "assets/fairy_run/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f001",
+        "url": "assets/fairy_run/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f002",
+        "url": "assets/fairy_run/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f003",
+        "url": "assets/fairy_run/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f004",
+        "url": "assets/fairy_run/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f005",
+        "url": "assets/fairy_run/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f006",
+        "url": "assets/fairy_run/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f007",
+        "url": "assets/fairy_run/frame_007.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f008",
+        "url": "assets/fairy_run/frame_008.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f009",
+        "url": "assets/fairy_run/frame_009.png"
+      },
+      {
+        "type": "image",
+        "key": "fairy_run__f010",
+        "url": "assets/fairy_run/frame_010.png"
+      },
+      {
+        "type": "animation",
+        "key": "fairy_run__anims",
+        "url": "assets/fairy_run/animation.json"
+      }
+    ]
+  }
+}
