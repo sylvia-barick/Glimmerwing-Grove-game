@@ -1,0 +1,70 @@
+{
+  "anims": [
+    {
+      "key": "wisp_pop",
+      "type": "frame",
+      "frameRate": 24,
+      "repeat": 0,
+      "frames": [
+        {
+          "key": "wisp_pop__f000",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f001",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f002",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f003",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f004",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f005",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f006",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f007",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f008",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f009",
+          "frame": "__BASE"
+        },
+        {
+          "key": "wisp_pop__f010",
+          "frame": "__BASE"
+        }
+      ]
+    }
+  ],
+  "textureSize": [
+    128,
+    128
+  ],
+  "contentBox": [
+    31,
+    53,
+    97,
+    124
+  ],
+  "origin": [
+    0.5,
+    0.9688
+  ]
+}

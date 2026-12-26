@@ -1,0 +1,66 @@
+{
+  "wisp_pop": {
+    "files": [
+      {
+        "type": "image",
+        "key": "wisp_pop__f000",
+        "url": "assets/wisp_pop/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f001",
+        "url": "assets/wisp_pop/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f002",
+        "url": "assets/wisp_pop/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f003",
+        "url": "assets/wisp_pop/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f004",
+        "url": "assets/wisp_pop/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f005",
+        "url": "assets/wisp_pop/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f006",
+        "url": "assets/wisp_pop/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f007",
+        "url": "assets/wisp_pop/frame_007.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f008",
+        "url": "assets/wisp_pop/frame_008.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f009",
+        "url": "assets/wisp_pop/frame_009.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_pop__f010",
+        "url": "assets/wisp_pop/frame_010.png"
+      },
+      {
+        "type": "animation",
+        "key": "wisp_pop__anims",
+        "url": "assets/wisp_pop/animation.json"
+      }
+    ]
+  }
+}

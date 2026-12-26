@@ -1,0 +1,51 @@
+{
+  "wisp_move": {
+    "files": [
+      {
+        "type": "image",
+        "key": "wisp_move__f000",
+        "url": "assets/wisp_move/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f001",
+        "url": "assets/wisp_move/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f002",
+        "url": "assets/wisp_move/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f003",
+        "url": "assets/wisp_move/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f004",
+        "url": "assets/wisp_move/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f005",
+        "url": "assets/wisp_move/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f006",
+        "url": "assets/wisp_move/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "wisp_move__f007",
+        "url": "assets/wisp_move/frame_007.png"
+      },
+      {
+        "type": "animation",
+        "key": "wisp_move__anims",
+        "url": "assets/wisp_move/animation.json"
+      }
+    ]
+  }
+}
